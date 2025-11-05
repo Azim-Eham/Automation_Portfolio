@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "ai-client-outreach",
+    "title": "AI Client Outreach Automation",
+    "summary": "Personalized emails via GPT; auto CRM logging",
+    "stack": ["n8n", "OpenAI", "Gmail", "Notion"],
+    "context": "Identify potential clients from Twitter; personalize outreach at scale.",
+    "solution": "n8n flows parse bios; GPT drafts emails; Gmail sends; Notion tracks replies.",
+    "results": ["4× reply rate", "2 hours/day saved", "Centralized CRM timeline"],
+    "cover": "outreach.png",
+    "links": { "demo": "", "repo": "", "post": "" }
+  },
+  {
+    "slug": "email-scraping-crm",
+    "title": "Email Scraping & CRM Automation",
+    "summary": "Auto-extract emails and sync to CRM",
+    "stack": ["Python", "Make.com", "Notion", "Sheets"],
+    "context": "Collect and qualify leads from sources, push to CRM.",
+    "solution": "Python parsers + Make.com flows; de-duplication; tagging; follow-up queues.",
+    "results": ["100% capture rate", "Faster outreach", "Reduced manual effort"],
+    "cover": "email_scraper.png",
+    "links": { "demo": "", "repo": "", "post": "" }
+  },
+  {
+    "slug": "ai-invoice-agent",
+    "title": "AI Invoice Agent",
+    "summary": "Parses invoices and writes to Sheets",
+    "stack": ["Python", "OpenAI", "Sheets", "n8n"],
+    "context": "Automate invoice parsing and logging for small businesses.",
+    "solution": "OCR + GPT extraction; validation; push to Sheets; alert on anomalies.",
+    "results": ["Minutes → seconds", "Fewer errors", "Transparent logs"],
+    "cover": "invoice.png",
+    "links": { "demo": "", "repo": "", "post": "" }
+  },
+  {
+    "slug": "social-media-automation",
+    "title": "AI Social Media Automation",
+    "summary": "Auto-generates and schedules AI-written posts across multiple platforms.",
+    "stack": ["Make.com", "OpenAI", "Google Sheets", "Facebook", "Instagram", "LinkedIn"],
+    "context": "Designed to streamline social media content creation by using AI to draft and post content automatically to multiple channels, eliminating repetitive manual work.",
+    "solution": "Google Sheets stores topic ideas and captions. OpenAI generates personalized social media posts for each platform (Facebook, Instagram, LinkedIn). Make.com automates publishing and logs activity back to Google Sheets. Separate routes manage content type and audience targeting, ensuring unique posts per platform.",
+    "results": [
+      "3× faster content publishing workflow",
+      "Full automation of posting to 3+ platforms",
+      "Consistent brand voice and centralized tracking in Sheets"
+    ],
+    "cover": "social_media.png",
+    "links": {
+      "demo": "",
+      "repo": "",
+      "post": ""
+    }
+  },
+  {
+    "slug": "rag-pipeline-automation",
+    "title": "AI RAG Pipeline Automation",
+    "summary": "End-to-end automated document management and retrieval pipeline with AI embeddings.",
+    "stack": ["n8n", "Supabase", "Google Drive", "Google Gemini", "OpenRouter"],
+    "context": "Designed to create a fully automated Retrieval-Augmented Generation (RAG) system that dynamically updates a vector database whenever files are uploaded, modified, or deleted in Google Drive. The system ensures the AI agent always has access to the latest document knowledge base.",
+    "solution": "Three Make.com pipelines manage document flow: (1) Upload Doc pipeline handles new files, converting them into embeddings via Google Gemini and storing them in Supabase. (2) Update Doc pipeline automatically refreshes vectors upon file edits. (3) Delete Doc pipeline removes obsolete records. The RAG Agent uses OpenRouter as a chat model connected to Supabase for real-time contextual responses based on stored embeddings.",
+    "results": [
+      "Fully automated RAG data lifecycle (upload, update, delete)",
+      "Instant embedding generation via Gemini and Supabase vector sync",
+      "Live AI responses powered by up-to-date document knowledge"
+    ],
+    "cover": "rag.png",
+    "links": {
+      "demo": "",
+      "repo": "",
+      "post": ""
+    }
+  },
+  {
+    "slug": "react-landing-pages",
+    "title": "React Landing Pages",
+    "summary": "High-converting landing pages",
+    "stack": ["React", "Tailwind"],
+    "context": "Rapid marketing experiments need fast pages.",
+    "solution": "Reusable sections/components; analytics ready.",
+    "results": ["Faster launch", "Consistent UX", "Easy iteration"],
+    "cover": "landing_page.png",
+    "links": { "demo": "", "repo": "", "post": "" }
+  }
+]
